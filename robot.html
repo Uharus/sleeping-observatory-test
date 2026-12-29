@@ -1,0 +1,48 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>로봇 글 목록 — The Sleeping Observatory</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#fff;font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;background:#020617 url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=2400&q=80') center/cover fixed;overflow-x:hidden}
+body:before{content:'';position:fixed;inset:0;background:linear-gradient(180deg,rgba(2,6,23,.72),rgba(2,6,23,.45) 45%,rgba(2,6,23,.82));z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1440px,100% - 48px);margin:auto}
+.topbar{height:68px;border-bottom:1px solid rgba(148,197,255,.25);background:rgba(2,8,28,.72);backdrop-filter:blur(14px);position:sticky;top:0;z-index:10}
+.topbar .wrap{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px;letter-spacing:-.03em;white-space:nowrap}.logo small{display:block;font-size:8px;letter-spacing:.28em;color:#7dd3fc;font-weight:600}
+.logo-mark{width:40px;height:40px;border:1.5px solid #22d3ee;border-radius:50%;display:grid;place-items:center;color:#67e8f9;font-size:22px;box-shadow:0 0 18px rgba(34,211,238,.45)}
+.menu{display:flex;gap:38px;font-size:15px;font-weight:600}.menu a{padding:23px 2px;position:relative}.menu a:first-child:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#22d3ee;box-shadow:0 0 12px #22d3ee}
+.cta{border:1px solid #22d3ee;border-radius:999px;padding:11px 20px;font-weight:700;background:linear-gradient(90deg,rgba(8,145,178,.35),rgba(16,185,129,.35));white-space:nowrap}
+.hero{display:grid;grid-template-columns:42% 58%;gap:56px;align-items:center;padding:54px 0 42px}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(45,212,191,.65);border-radius:999px;padding:8px 15px;color:#5eead4;font-size:14px;font-weight:700;background:rgba(2,20,30,.55)}
+.badge i{width:7px;height:7px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 10px #2dd4bf}
+h1{font-size:clamp(54px,5.2vw,84px);line-height:1.08;letter-spacing:-.055em;margin:26px 0 24px;font-weight:850}
+h1 .grad{background:linear-gradient(90deg,#67e8f9,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;border-bottom:3px solid #22d3ee}
+.lead{font-size:18px;line-height:1.65;color:#dbeafe;margin:0 0 30px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}.btn{border-radius:999px;padding:15px 26px;font-weight:800}.btn.fill{color:#04202b;background:linear-gradient(90deg,#67e8f9,#6ee7b7)}.btn.line{border:1px solid rgba(255,255,255,.55);background:rgba(2,6,23,.35)}
+.stats{display:flex;gap:0;margin-top:38px}.stat{padding-right:28px;margin-right:28px;border-right:1px solid rgba(255,255,255,.25)}.stat:last-child{border:0}.stat b{font-size:21px;display:block}.stat span{font-size:12px;color:#cbd5e1}
+.featured{border:1px solid rgba(103,232,249,.55);border-radius:18px;overflow:hidden;background:rgba(2,10,32,.78);box-shadow:0 0 34px rgba(14,165,233,.22)}
+.featured .photo{position:relative;height:430px;background:url('https://images.unsplash.com/photo-1532693322450-2cb5c511067d?auto=format&fit=crop&w=1600&q=80') center/cover}.featured .photo:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(2,10,32,.9))}
+.pill{position:absolute;top:18px;left:18px;border:1px solid rgba(255,255,255,.5);background:rgba(2,6,23,.55);border-radius:999px;padding:7px 13px;font-size:12px;font-weight:800;letter-spacing:.08em}
+.bookmark{position:absolute;top:16px;right:16px;width:42px;height:42px;border:1px solid rgba(255,255,255,.55);border-radius:50%;display:grid;place-items:center;background:rgba(2,6,23,.5)}
+.featured .body{padding:4px 28px 26px;margin-top:-58px;position:relative}.featured h2{font-size:34px;margin:0 0 8px;letter-spacing:-.04em}.featured p{color:#dbeafe;margin:0 0 18px}
+.meta-row{display:flex;justify-content:space-between;align-items:center;gap:16px;color:#cbd5e1;font-size:14px}.detail{border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:10px 18px;color:#fff;font-weight:700;white-space:nowrap}
+.explore-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:18px 0 20px}.eyebrow{color:#5eead4;letter-spacing:.22em;font-size:13px;font-weight:800}.explore-head h2{font-size:36px;margin:6px 0 0;letter-spacing:-.04em}.explore-head p{color:#dbeafe;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding-bottom:34px}
+.card{border:1px solid var(--c);border-radius:16px;overflow:hidden;background:rgba(2,10,32,.82);box-shadow:0 0 24px color-mix(in srgb,var(--c) 25%,transparent)}
+.card .photo{height:210px;background-size:cover;background-position:center;position:relative}.card .photo:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(2,10,32,.88))}
+.icon{position:absolute;z-index:2;left:18px;top:18px;width:72px;height:72px;border:1.5px solid var(--c);border-radius:50%;display:grid;place-items:center;font-size:34px;color:var(--c);background:rgba(2,6,23,.45)}
+.num{position:absolute;z-index:2;right:16px;top:16px;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:4px 11px;background:rgba(2,6,23,.5)}
+.card .body{padding:20px 22px 22px}.card h3{font-size:25px;margin:0 0 10px}.card p{color:#dbeafe;line-height:1.6;margin:0 0 16px;min-height:52px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tags a{border:1px solid var(--c);color:var(--c);border-radius:6px;padding:5px 9px;font-size:12px;font-weight:700}
+.go{color:var(--c);font-weight:800}
+.infobar{border-top:1px solid rgba(148,197,255,.3);background:rgba(2,8,28,.85);padding:16px 0;font-size:14px;color:#dbeafe}.infobar .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+@media(max-width:900px){.wrap{width:calc(100% - 32px)}.menu{display:none}.hero{grid-template-columns:1fr;padding-top:36px}.featured .photo{height:300px}.cards{grid-template-columns:1fr}.explore-head{align-items:start;flex-direction:column}h1{font-size:52px}.stats{flex-wrap:wrap;gap:18px}.stat{padding-right:18px;margin-right:0}}
+
+.list{display:grid;gap:22px;padding-bottom:40px}
+.item{display:grid;grid-template-columns:320px 1fr;border:1px solid var(--c,#22d3ee);border-radius:16px;overflow:hidden;background:rgba(2,10,32,.82)}
+.item img{width:100%;height:100%;min-height:180px;object-fit:cover}
+.item .body{padding:22px}.item h3{font-size:24px;margin:8px 0}.item h3 a:hover{text-decoration:underline}
+.code{font-family:monospace;color:var(--c,#22d3ee);font-weight:800;letter-spacing:.06em}
+@media(max-width:900px){.item{grid-template-columns:1fr}}
+</style></head><body>
+<header class="topbar"><div class="wrap"><a class="logo" href="index.html"><span class="logo-mark">✦</span><span>The Sleeping Observatory<small>SPACE · ROBOT · ANIMALS</small></span></a><nav class="menu"><a href="index.html">홈</a><a href="space.html">우주</a><a href="robot.html">로봇</a><a href="animals.html">동물</a><a href="all.html">전체 글</a></nav><a class="cta" href="posts/space-b.html">최신호 읽기 →</a></div></header>
+<main class="wrap"><section style="padding:44px 0 26px"><span class="badge"><i></i>주간 과학 브리핑</span><h1 style="font-size:clamp(40px,4vw,60px)">로봇 글 목록</h1></section>
+<div class="list"><article class="item" style="--c:#fb923c"><a href="posts/robot-a.html"><img src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1600&q=80" alt="빛나는 피부 소프트 로봇과 의료 로봇 — 휴머노이드 이미지 (Unsplash)"></a><div class="body"><span class="code">2612_01_로봇</span><h3><a href="posts/robot-a.html">주간 과학 보고서: 로봇</a></h3><p style="color:#dbeafe">빛나는 피부 소프트 로봇과 의료 로봇 — 휴머노이드 이미지 (Unsplash)</p></div></article><article class="item" style="--c:#fb923c"><a href="posts/robot-b.html"><img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1600&q=80" alt="휴머노이드의 기억과 전신 제어 — 로봇 이미지 (Unsplash)"></a><div class="body"><span class="code">2612_02_로봇</span><h3><a href="posts/robot-b.html">휴머노이드의 기억, 전신 제어, 그리고 현장 투입의 간극</a></h3><p style="color:#dbeafe">휴머노이드의 기억과 전신 제어 — 로봇 이미지 (Unsplash)</p></div></article></div></main>
+<footer class="infobar"><div class="wrap"><span>☾ The Sleeping Observatory · 잠자는 관측소</span><span>✦ 우주 · 로봇 · 동물</span><span>◷ 매주 월요일 주간 과학 브리핑</span><span>* 원출처 링크와 연구 단계를 함께 기록합니다.</span></div></footer>
+</body></html>
