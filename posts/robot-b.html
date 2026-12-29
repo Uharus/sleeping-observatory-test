@@ -1,0 +1,92 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[Weekly Science Report: Robot] 2026-12-20 – 2026-12-27 — Humanoid Memory, Whole-Body Control, and the Deployment Gap / [주간 과학 보고서: 로봇] 2026-12-20 ~ 2026-12-27 — 휴머노이드의 기억, 전신 제어, 그리고 현장 투입의 간극 — The Sleeping Observatory</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,'Malgun Gothic',sans-serif;color:#111;background:#F7F3EA;background-image:linear-gradient(#e7dfcd 1px,transparent 1px),linear-gradient(90deg,#e7dfcd 1px,transparent 1px);background-size:28px 28px;line-height:1.75}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{border-bottom:2px solid #111;background:rgba(247,243,234,.92)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-weight:900;letter-spacing:.04em}.logo small{display:block;font-weight:400;letter-spacing:.3em;font-size:11px}
+.menu a{color:#111;text-decoration:none;margin-left:18px;font-weight:600}
+.subbtn{background:#111;color:#fff!important;padding:8px 18px;border-radius:999px}
+.badge{display:inline-block;font-family:monospace;border:1.5px solid #111;border-radius:999px;padding:4px 14px;background:#fff;font-size:13px;letter-spacing:.12em}
+h1.hero{font-size:clamp(42px,7.5vw,88px);line-height:1.08;font-weight:900;letter-spacing:-.03em;margin:22px 0}
+.u-teal{box-shadow:inset 0 -14px 0 #bfe3e0}.u-orange{box-shadow:inset 0 -14px 0 #f6d3b3}
+.lede{font-size:19px;max-width:640px}
+.pills{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 40px}
+.pill{border:2px solid;border-radius:999px;padding:10px 22px;font-weight:800;text-decoration:none;background:#fff}
+.p-space{color:#0E7C86;border-color:#0E7C86}.p-robot{color:#E86A17;border-color:#E86A17}.p-animals{color:#5b8c2a;border-color:#7CB342}
+.feature{display:grid;grid-template-columns:2fr 3fr;background:#fff;border:2px solid #111;border-radius:24px;overflow:hidden;margin-bottom:56px}
+.feature .txt{padding:34px}.feature h2{font-size:32px;line-height:1.3;margin:12px 0}
+.art{min-height:340px;display:flex;align-items:center;justify-content:center}
+.art-space{background:radial-gradient(circle at 70% 30%,#2a6f8e,#0b1e3a 65%)}
+.art-robot{background:linear-gradient(135deg,#f4a259,#bc4b26)}
+.art-animals{background:linear-gradient(135deg,#7fb069,#1d4e4a)}
+.art-agency{background:linear-gradient(135deg,#6d597a,#355070)}
+.cta{display:inline-block;background:#111;color:#fff;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin:24px 0 56px}
+.card{background:#fff;border:2px solid #111;border-radius:18px;overflow:hidden}
+.card .art{min-height:170px}.card .txt{padding:20px}.card h3{margin:8px 0;line-height:1.4}
+.stripe{height:8px}.s-space{background:#0E7C86}.s-robot{background:#E86A17}.s-animals{background:#7CB342}.s-agency{background:#6d597a}
+.tag{display:inline-block;font-family:monospace;font-size:12px;border:1.5px solid;border-radius:999px;padding:2px 10px}
+.subscribe{border:2px dashed #111;border-radius:24px;padding:40px;text-align:center;background:#fff;margin-bottom:56px}
+footer{border-top:2px solid #111;padding:22px 0 40px;font-size:14px}
+footer a{color:#111;margin-right:16px}
+article{background:#fff;border:2px solid #111;border-radius:24px;padding:40px;margin:36px 0 56px}
+article h1{line-height:1.3}article h3{margin-top:36px;border-top:1px solid #ddd;padding-top:24px}
+.meta{font-family:monospace;font-size:13px;color:#555}
+table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:6px 12px}
+@media(max-width:760px){.feature{grid-template-columns:1fr}.menu a{margin-left:10px}}
+</style></head><body>
+<header><div class="wrap nav"><div class="logo">The Sleeping<small>OBSERVATORY</small></div><nav class="menu"><a href="../index.html">홈</a><a href="../index.html#space">Space</a><a href="../index.html#robot">Robot</a><a href="../index.html#animals">Animals</a><a class="subbtn" href="../index.html#subscribe">구독하기</a></nav></div></header>
+<div class="wrap"><article><span class="tag" style="color:inherit">Robot 로봇</span> <span class="meta">2026-12-20 ~ 2026-12-27</span><h1>[Weekly Science Report: Robot] 2026-12-20 – 2026-12-27 — Humanoid Memory, Whole-Body Control, and the Deployment Gap / [주간 과학 보고서: 로봇] 2026-12-20 ~ 2026-12-27 — 휴머노이드의 기억, 전신 제어, 그리고 현장 투입의 간극</h1><div class="art art-robot" style="border-radius:18px;margin-bottom:24px"><svg width="220" height="160" viewBox="0 0 220 160"><rect x="70" y="45" width="80" height="65" rx="16" fill="#fff"/><circle cx="95" cy="75" r="8" fill="#111"/><circle cx="125" cy="75" r="8" fill="#111"/><path d="M95 95 Q110 105 125 95" stroke="#111" fill="none" stroke-width="3"/><line x1="110" y1="45" x2="110" y2="22" stroke="#fff" stroke-width="4"/><circle cx="110" cy="18" r="6" fill="#fff"/><rect x="88" y="115" width="44" height="26" rx="8" fill="#fff"/></svg></div><h3>보고서 헤더</h3>
+<ul>
+<li>기록 번호: SM-0014 ~ SM-0016</li>
+<li>기간: 2026-12-20 ~ 2026-12-27</li>
+<li>분류: 로봇 (Robot)</li>
+<li>항목: 3건 (B4–B6)</li>
+<li>검증 상태: 3건 모두 원출처와 일치. 다만 B4·B5는 동료심사 전 프리프린트이며 수치는 연구진의 자기 보고 값이다. B6은 연구 소식이 아닌 칼럼·분석 기사다.</li>
+</ul>
+<h2>English Section</h2>
+<h3>SM-0014. REARVIEW: A Fixed-Slot Memory Model for Humanoid Robots</h3>
+<p>REARVIEW stores only selected key scenes from a humanoid robot&#x27;s past in a fixed-size set of memory slots, then uses a world model to surface the single most relevant upcoming key moment for action. The authors report a 24.3-point improvement in stepwise task success scores over the previous best model. The work is a preprint and has not yet undergone peer review.</p>
+<p>Source: <a href="https://arxiv.org/abs/2612.35153">arXiv</a></p>
+<h3>SM-0015. SteerWBC: Steering Whole-Body Control from Six Trajectory Points</h3>
+<p>SteerWBC controls a humanoid&#x27;s whole body from trajectories specified at six points — pelvis, head, both wrists, and both ankles — using a single transformer trained with reinforcement learning. On 1,383 motions not seen in training, reported wrist tracking error stayed within 7.0–7.2 millimeters, and the approach was validated on a real Unitree G1 robot. The work is a preprint and has not yet undergone peer review.</p>
+<p>Source: <a href="https://arxiv.org/abs/2612.40660">arXiv</a></p>
+<h3>SM-0016. From Demo Videos to the Factory Floor: The Deployment Gap</h3>
+<p>A Korean robotics column examines why polished demonstration videos do not translate directly into factory and logistics deployments. It points to force control, inference-latency timing, handling of unfamiliar situations, and a safety brake that can refuse a wrong judgment as the unresolved requirements. This is commentary and analysis, not a new research result.</p>
+<p>Source: <a href="https://www.hellot.net/news/article.html?no=117404">Hellot (헬로티)</a></p>
+<h2>한국어 섹션</h2>
+<h3>SM-0014. 과거를 다 기억하지 않는 휴머노이드, REARVIEW</h3>
+<p><em>REARVIEW: A Fixed-Slot Memory Model for Humanoid Robots</em></p>
+<ul>
+<li>핵심: REARVIEW는 고정된 크기의 기억 슬롯에 중요한 과거 장면만 골라 저장하고, 월드 모델을 이용해 다음 핵심 순간 하나를 행동 결정에 반영하는 기억 모델이다.</li>
+<li>과거 전체를 입력하는 방식의 비효율과 방해를 줄이는 것이 설계의 요점이다.</li>
+<li>연구진은 기존 최고 모델 대비 단계별 작업 성공 점수가 24.3점 향상됐다고 보고했다. 이는 프리프린트의 자기 보고 수치로, 독립 재현은 아직 없다.</li>
+<li>수치: 단계별 작업 성공 점수 +24.3점 (기존 최고 모델 대비, 연구진 보고).</li>
+<li>연구 단계: 프리프린트 (arXiv cs.RO, 2026-12-21). 동료심사 전이다.</li>
+<li>원출처: <a href="https://arxiv.org/abs/2612.35153">arXiv — REARVIEW</a></li>
+<li>짚어가야 할 질문: 기억 슬롯의 교체 정책은 어떤 기준으로 장면을 버리며, 실패 복구처럼 드물지만 결정적인 장면이 슬롯에서 밀려날 때 성능은 어떻게 변하는가? 벤치마크 밖의 분포 이동 조건에서도 +24.3점의 향상이 유지되는지 검증이 필요하다.</li>
+</ul>
+<h3>SM-0015. 여섯 지점의 궤적으로 전신을 제어하는 SteerWBC</h3>
+<p><em>SteerWBC: Steering Whole-Body Control from Six Trajectory Points</em></p>
+<ul>
+<li>핵심: SteerWBC는 골반·머리·양 손목·양 발목 등 6개 지점의 궤적을 입력으로 받아, 강화학습으로 훈련한 단일 트랜스포머가 휴머노이드 전신을 제어하는 방식이다.</li>
+<li>학습에 쓰지 않은 동작 1,383개에서 손목 추적 오차가 7.0~7.2mm 수준으로 보고됐다.</li>
+<li>시뮬레이션에 그치지 않고 Unitree G1 실기에서도 검증했다고 밝힌 점이 특징이다.</li>
+<li>수치: 제어 지점 6개, 미학습 동작 1,383개, 손목 오차 7.0~7.2mm (연구진 보고).</li>
+<li>연구 단계: 프리프린트 (arXiv cs.RO, 2026-12-24). 동료심사 전이며, 실기 검증 조건의 세부 사항은 원문 확인이 필요하다.</li>
+<li>원출처: <a href="https://arxiv.org/abs/2612.40660">arXiv — SteerWBC</a></li>
+<li>짚어가야 할 질문: 접촉 하중, 탑재물 질량 변화, 추론 지연이 겹치는 조건에서도 손목 오차 수 mm 수준이 유지되는가? 궤적 추종 정확도와 전도·충돌 같은 안전 제약 사이의 상충을 어떤 지표로 함께 보고하는지가 실용성의 판단 기준이 된다.</li>
+</ul>
+<h3>SM-0016. 데모 영상과 공장 현장 사이의 간극</h3>
+<p><em>From Demo Videos to the Factory Floor: The Deployment Gap</em></p>
+<ul>
+<li>핵심: 헬로티의 &#x27;[봇규의 헬로BOT]&#x27; 칼럼(2026-12-26)은 데모 영상 속 로봇과 공장·물류 현장에 투입되는 로봇 사이의 간극을 다룬다.</li>
+<li>힘 조절, 추론 지연의 타이밍, 처음 보는 상황에 대한 대처가 현장 투입의 병목으로 지목된다.</li>
+<li>특히 잘못된 판단을 스스로 거부하는 &#x27;안전 브레이크&#x27;의 필요성이 제기된다. 이는 새 연구 결과가 아니라 현장 해설·분석이다.</li>
+<li>수치: 정량 수치 없음 (칼럼성 분석).</li>
+<li>연구 단계: 칼럼 (헬로티, 2026-12-26). 연구 소식과 같은 무게로 읽어서는 안 된다.</li>
+<li>원출처: <a href="https://www.hellot.net/news/article.html?no=117404">헬로티 — 봇규의 헬로BOT</a></li>
+<li>짚어가야 할 질문: 현장 투입 준비도를 데모 성공률이 아닌 어떤 지표로 측정해야 하는가? 개입 빈도, 무중단 가동 시간, 실패 시 안전 정지율처럼 운용 단계의 지표를 표준화하려는 시도가 업계에서 어디까지 진행됐는지 확인할 필요가 있다.</li>
+</ul><p><a class="cta" href="../index.html">홈으로</a></p></article></div>
+<footer><div class="wrap">The Sleeping Observatory · 잠자는 관측소 — <a href="../index.html">소개</a><a href="../index.html#space">Space 우주</a><a href="../index.html#robot">Robot 로봇</a><a href="../index.html#animals">Animals 동물</a> RSS (시제품)</div></footer>
+</body></html>
