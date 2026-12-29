@@ -1,66 +1,50 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>[Weekly Science Report: Agency Updates] 2612_02_기관동향 — NASA&#x27;s Year-End and KASA Background Briefs / [주간 과학 보고서: 기관동향] 2612_02_기관동향 — NASA 연말 동향과 KASA 배경 자료 — The Sleeping Observatory</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;600&display=swap"><style>
-:root{
---topic-space:#2EE6D6;--topic-robot:#FF9A3D;--topic-animals:#A6E34A;--highlight:#FDE68A;
---ink:#F4F7FF;--paper:#0B1736;--canvas:#040A1D;--grid-line:#16264D;--line:#2C3E6E;--muted:#C7D2EE;
---font-sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;
---font-serif:'Gowun Batang','Noto Serif KR',Georgia,serif;
---font-mono:'IBM Plex Mono',ui-monospace,monospace;
---text-xs:12px;--text-sm:14px;--text-base:16px;--text-lg:20px;--text-xl:clamp(28px,4vw,36px);
---space-1:4px;--space-2:8px;--space-3:16px;--space-4:24px;--space-5:48px;--space-6:72px;
---radius:16px;--shadow:0 0 24px rgba(46,230,214,.12);--shadow-hover:0 0 36px rgba(46,230,214,.28);
-}
-*{box-sizing:border-box}
-body{margin:0;font-family:var(--font-sans);font-size:var(--text-base);color:var(--ink);background:var(--canvas);background-image:radial-gradient(1.5px 1.5px at 20px 30px,var(--ink) 50%,transparent 51%),radial-gradient(1px 1px at 130px 90px,var(--ink) 50%,transparent 51%),radial-gradient(1.2px 1.2px at 70px 160px,var(--highlight) 50%,transparent 51%),radial-gradient(1px 1px at 190px 40px,var(--topic-space) 50%,transparent 51%),radial-gradient(900px 500px at 85% -10%,var(--grid-line),transparent 60%),linear-gradient(var(--canvas),var(--paper));background-size:240px 240px,240px 240px,240px 240px,240px 240px,100% 100%,100% 100%;background-attachment:fixed;line-height:1.75}
-.wrap{max-width:1080px;margin:0 auto;padding:0 var(--space-3)}
-header,footer{background:var(--paper)}
-header{border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:var(--space-3) 0;gap:var(--space-3);flex-wrap:wrap}
-.logo{font-family:var(--font-serif);font-weight:700;font-size:var(--text-lg);line-height:1.2}
-.logo small{display:block;font-family:var(--font-mono);font-size:var(--text-xs);letter-spacing:.3em}
-.menu a{color:var(--ink);text-decoration:none;margin-left:var(--space-3);font-weight:600;font-size:var(--text-sm)}
-.sheet{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:var(--space-5);margin:var(--space-5) 0}
-.badge{display:inline-block;font-family:var(--font-mono);font-size:var(--text-xs);letter-spacing:.12em;border:1px solid var(--topic-space);color:var(--topic-space);border-radius:999px;padding:var(--space-1) var(--space-3);background:var(--canvas);box-shadow:0 0 16px rgba(46,230,214,.25)}
-h1.hero{font-family:var(--font-serif);font-size:calc(var(--text-xl)*2.2);line-height:1.12;font-weight:700;letter-spacing:-.02em;margin:var(--space-4) 0}
-.hl{color:var(--topic-space);text-shadow:0 0 24px var(--topic-space);box-shadow:inset 0 -.12em 0 var(--topic-robot)}
-.lede{font-size:var(--text-lg);line-height:1.55;max-width:66ch;margin:0}
-.pills{display:flex;gap:var(--space-3);flex-wrap:wrap;margin-top:var(--space-4)}
-.pill{border:1.5px solid;border-radius:999px;padding:var(--space-2) var(--space-4);font-weight:700;text-decoration:none;background:var(--canvas);font-size:var(--text-sm);box-shadow:0 0 18px rgba(46,230,214,.18)}
-.p-space{color:var(--topic-space);border-color:var(--topic-space)}
-.p-robot{color:var(--topic-robot);border-color:var(--topic-robot)}
-.p-animals{color:var(--topic-animals);border-color:var(--topic-animals)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-4);margin:var(--space-4) 0 var(--space-6)}
-.card{grid-column:span 1;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--ink);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;transition:transform 150ms ease,box-shadow 150ms ease}
-.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-hover)}
-.card[data-topic=space]{border-color:var(--topic-space);box-shadow:0 0 22px rgba(46,230,214,.20)}
-.card[data-topic=robot]{border-color:var(--topic-robot);box-shadow:0 0 22px rgba(255,154,61,.20)}
-.card[data-topic=animals]{border-color:var(--topic-animals);box-shadow:0 0 22px rgba(166,227,74,.20)}
-.feature{grid-column:1/-1;display:grid;grid-template-columns:2fr 3fr}
-.feature .txt{padding:var(--space-5)}
-.feature h2{font-family:var(--font-serif);font-size:var(--text-xl);line-height:1.25;margin:var(--space-3) 0}
-.meta-bar{font-family:var(--font-mono);font-size:var(--text-xs);font-variant-numeric:tabular-nums;display:flex;justify-content:space-between;gap:var(--space-2);padding:var(--space-2) var(--space-3);border-bottom:1px dashed var(--line)}
-.art{min-height:168px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
-.feature .art{min-height:100%;border-bottom:0;border-left:1px solid var(--line)}
-.art-space{background:radial-gradient(circle at 70% 30%,var(--topic-space),transparent 45%),linear-gradient(160deg,var(--paper),var(--canvas))}.art-robot{background:radial-gradient(circle at 50% 40%,var(--topic-robot),transparent 50%),linear-gradient(160deg,var(--paper),var(--canvas))}.art-animals{background:radial-gradient(circle at 50% 60%,var(--topic-animals),transparent 50%),linear-gradient(160deg,var(--paper),var(--canvas))}.art-agency{background:radial-gradient(circle at 50% 30%,var(--highlight),transparent 45%),linear-gradient(160deg,var(--paper),var(--canvas))}
-.card .txt{padding:var(--space-3);flex:1}
-.card h3{font-size:var(--text-lg);line-height:1.35;margin:0 0 var(--space-2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.card h3 a{color:var(--ink);text-decoration:none}
-.summary{font-size:var(--text-sm);line-height:1.55;color:var(--muted);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.bottom-bar{font-family:var(--font-mono);font-size:var(--text-xs);padding:var(--space-2) var(--space-3);border-top:1px dashed var(--line);display:flex;justify-content:space-between}
-.tag{font-family:var(--font-mono);font-size:var(--text-xs)}
-.cta{display:inline-block;background:var(--topic-space);color:var(--canvas);box-shadow:0 0 20px rgba(46,230,214,.45);padding:var(--space-2) var(--space-4);border-radius:999px;text-decoration:none;font-weight:700;font-size:var(--text-sm);margin-top:var(--space-3)}
-h2.section{font-family:var(--font-serif);font-size:var(--text-xl);margin:var(--space-6) 0 0;background:var(--paper);display:inline-block;padding:var(--space-1) var(--space-3);border:1px solid var(--line)}
-footer{border-top:1px solid var(--line);padding:var(--space-4) 0 var(--space-5);font-size:var(--text-sm)}
-footer a{color:var(--ink);margin-right:var(--space-3)}
-article{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:var(--space-5);margin:var(--space-5) auto var(--space-6);max-width:860px}
-article a{color:var(--topic-space)}article h1{font-family:var(--font-serif);font-size:var(--text-xl);line-height:1.25}
-article h2{font-size:var(--text-lg)}article h3{font-size:var(--text-lg);margin-top:var(--space-5);border-top:1px dashed var(--line);padding-top:var(--space-4)}
-.meta{font-family:var(--font-mono);font-size:var(--text-xs);color:var(--muted)}
-table{border-collapse:collapse;font-size:var(--text-sm)}td,th{border:1px solid var(--line);padding:var(--space-1) var(--space-2)}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:640px){.grid{grid-template-columns:1fr}.feature{grid-template-columns:1fr}.feature .art{border-left:0;border-top:1px solid var(--line);min-height:192px}.sheet,article{padding:var(--space-4)}.menu a{margin-left:var(--space-2)}}
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2612_02_기관동향 · NASA 연말 동향과 KASA 배경 자료 — The Sleeping Observatory</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;600&display=swap"><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#fff;font-family:'Pretendard Variable',Pretendard,-apple-system,sans-serif;background:#020617 url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=2400&q=80') center/cover fixed;overflow-x:hidden}
+body:before{content:'';position:fixed;inset:0;background:linear-gradient(180deg,rgba(2,6,23,.72),rgba(2,6,23,.45) 45%,rgba(2,6,23,.82));z-index:-1}
+a{color:inherit;text-decoration:none}.wrap{width:min(1440px,100% - 48px);margin:auto}
+.topbar{height:68px;border-bottom:1px solid rgba(148,197,255,.25);background:rgba(2,8,28,.72);backdrop-filter:blur(14px);position:sticky;top:0;z-index:10}
+.topbar .wrap{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px;letter-spacing:-.03em;white-space:nowrap}.logo small{display:block;font-size:8px;letter-spacing:.28em;color:#7dd3fc;font-weight:600}
+.logo-mark{width:40px;height:40px;border:1.5px solid #22d3ee;border-radius:50%;display:grid;place-items:center;color:#67e8f9;font-size:22px;box-shadow:0 0 18px rgba(34,211,238,.45)}
+.menu{display:flex;gap:38px;font-size:15px;font-weight:600}.menu a{padding:23px 2px;position:relative}.menu a:first-child:after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#22d3ee;box-shadow:0 0 12px #22d3ee}
+.cta{border:1px solid #22d3ee;border-radius:999px;padding:11px 20px;font-weight:700;background:linear-gradient(90deg,rgba(8,145,178,.35),rgba(16,185,129,.35));white-space:nowrap}
+.hero{display:grid;grid-template-columns:42% 58%;gap:56px;align-items:center;padding:54px 0 42px}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(45,212,191,.65);border-radius:999px;padding:8px 15px;color:#5eead4;font-size:14px;font-weight:700;background:rgba(2,20,30,.55)}
+.badge i{width:7px;height:7px;border-radius:50%;background:#2dd4bf;box-shadow:0 0 10px #2dd4bf}
+h1{font-size:clamp(54px,5.2vw,84px);line-height:1.08;letter-spacing:-.055em;margin:26px 0 24px;font-weight:850}
+h1 .grad{background:linear-gradient(90deg,#67e8f9,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;border-bottom:3px solid #22d3ee}
+.lead{font-size:18px;line-height:1.65;color:#dbeafe;margin:0 0 30px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}.btn{border-radius:999px;padding:15px 26px;font-weight:800}.btn.fill{color:#04202b;background:linear-gradient(90deg,#67e8f9,#6ee7b7)}.btn.line{border:1px solid rgba(255,255,255,.55);background:rgba(2,6,23,.35)}
+.stats{display:flex;gap:0;margin-top:38px}.stat{padding-right:28px;margin-right:28px;border-right:1px solid rgba(255,255,255,.25)}.stat:last-child{border:0}.stat b{font-size:21px;display:block}.stat span{font-size:12px;color:#cbd5e1}
+.featured{border:1px solid rgba(103,232,249,.55);border-radius:18px;overflow:hidden;background:rgba(2,10,32,.78);box-shadow:0 0 34px rgba(14,165,233,.22)}
+.featured .photo{position:relative;height:430px;background:url('https://images.unsplash.com/photo-1532693322450-2cb5c511067d?auto=format&fit=crop&w=1600&q=80') center/cover}.featured .photo:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(2,10,32,.9))}
+.pill{position:absolute;top:18px;left:18px;border:1px solid rgba(255,255,255,.5);background:rgba(2,6,23,.55);border-radius:999px;padding:7px 13px;font-size:12px;font-weight:800;letter-spacing:.08em}
+.bookmark{position:absolute;top:16px;right:16px;width:42px;height:42px;border:1px solid rgba(255,255,255,.55);border-radius:50%;display:grid;place-items:center;background:rgba(2,6,23,.5)}
+.featured .body{padding:4px 28px 26px;margin-top:-58px;position:relative}.featured h2{font-size:34px;margin:0 0 8px;letter-spacing:-.04em}.featured p{color:#dbeafe;margin:0 0 18px}
+.meta-row{display:flex;justify-content:space-between;align-items:center;gap:16px;color:#cbd5e1;font-size:14px}.detail{border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:10px 18px;color:#fff;font-weight:700;white-space:nowrap}
+.explore-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:18px 0 20px}.eyebrow{color:#5eead4;letter-spacing:.22em;font-size:13px;font-weight:800}.explore-head h2{font-size:36px;margin:6px 0 0;letter-spacing:-.04em}.explore-head p{color:#dbeafe;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding-bottom:34px}
+.card{border:1px solid var(--c);border-radius:16px;overflow:hidden;background:rgba(2,10,32,.82);box-shadow:0 0 24px color-mix(in srgb,var(--c) 25%,transparent)}
+.card .photo{height:210px;background-size:cover;background-position:center;position:relative}.card .photo:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(2,10,32,.88))}
+.icon{position:absolute;z-index:2;left:18px;top:18px;width:72px;height:72px;border:1.5px solid var(--c);border-radius:50%;display:grid;place-items:center;font-size:34px;color:var(--c);background:rgba(2,6,23,.45)}
+.num{position:absolute;z-index:2;right:16px;top:16px;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:4px 11px;background:rgba(2,6,23,.5)}
+.card .body{padding:20px 22px 22px}.card h3{font-size:25px;margin:0 0 10px}.card p{color:#dbeafe;line-height:1.6;margin:0 0 16px;min-height:52px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tags a{border:1px solid var(--c);color:var(--c);border-radius:6px;padding:5px 9px;font-size:12px;font-weight:700}
+.go{color:var(--c);font-weight:800}
+.infobar{border-top:1px solid rgba(148,197,255,.3);background:rgba(2,8,28,.85);padding:16px 0;font-size:14px;color:#dbeafe}.infobar .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+@media(max-width:900px){.wrap{width:calc(100% - 32px)}.topbar{height:auto}.topbar .wrap{height:auto;flex-wrap:wrap;padding:12px 0;gap:12px}.logo{font-size:17px}.cta{padding:9px 14px;font-size:14px}.menu{order:3;width:100%;display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.menu::-webkit-scrollbar{display:none}.menu a{flex:0 0 auto;padding:8px 14px;border:1px solid rgba(148,197,255,.4);border-radius:999px;background:rgba(2,8,28,.6)}.menu a:first-child:after{display:none}.hero{grid-template-columns:1fr;padding-top:36px}.featured .photo{height:300px}.cards{grid-template-columns:1fr}.explore-head{align-items:start;flex-direction:column}h1{font-size:52px}.stats{flex-wrap:wrap;gap:18px}.stat{padding-right:18px;margin-right:0}}
+
+article.post{max-width:860px;margin:36px auto 56px;background:rgba(2,10,32,.86);border:1px solid rgba(148,197,255,.3);border-radius:18px;padding:40px;line-height:1.75;box-shadow:0 0 34px rgba(14,165,233,.16)}
+.code-badge{display:inline-block;font-family:monospace;font-weight:800;letter-spacing:.06em;color:var(--c);border:1px solid var(--c);border-radius:999px;padding:5px 13px;font-size:13px;background:rgba(2,6,23,.55)}
+.topic-label{color:#dbeafe;font-weight:700;margin-left:8px;font-size:14px}
+h1.post-title{font-size:clamp(30px,4vw,44px);line-height:1.2;margin:18px 0 24px}
+article.post h2{font-size:24px;margin-top:36px}article.post h3{font-size:20px;margin-top:32px;border-top:1px dashed rgba(148,197,255,.35);padding-top:24px}
+article.post a{color:#67e8f9}article.post .meta{font-family:monospace;font-size:12px;color:#c7d2ee}
+article.post table{border-collapse:collapse;font-size:14px}article.post td,article.post th{border:1px solid rgba(148,197,255,.35);padding:4px 8px}
+@media(max-width:900px){article.post{padding:24px 18px;margin:20px auto 40px}}
 </style></head><body>
-<header><div class="wrap nav"><div class="logo">The Sleeping<small>OBSERVATORY</small></div><nav class="menu"><a href="../index.html">홈</a><a href="../space.html">Space</a><a href="../robot.html">Robot</a><a href="../animals.html">Animals</a></nav></div></header>
-<div class="wrap"><article><span class="tag">기관동향</span> <span class="meta">2612_02_기관동향</span><h1>2612_02_기관동향 · [Weekly Science Report: Agency Updates] 2612_02_기관동향 — NASA&#x27;s Year-End and KASA Background Briefs / [주간 과학 보고서: 기관동향] 2612_02_기관동향 — NASA 연말 동향과 KASA 배경 자료</h1><figure style="margin:0 0 var(--space-4)"><img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=1600&q=80" alt="NASA·KASA 동향 — 로켓 발사 이미지 (Unsplash)" style="width:100%;max-height:420px;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line)"><figcaption class="meta" style="margin-top:var(--space-2)">NASA·KASA 동향 — 로켓 발사 이미지 (Unsplash)</figcaption></figure><h3>보고서 헤더</h3>
+<header class="topbar"><div class="wrap"><a class="logo" href="../index.html"><span class="logo-mark">✦</span><span>The Sleeping Observatory<small>SPACE · ROBOT · ANIMALS</small></span></a><nav class="menu"><a href="../index.html">홈</a><a href="../space.html">우주</a><a href="../robot.html">로봇</a><a href="../animals.html">동물</a><a href="../all.html">전체 글</a></nav><a class="cta" href="../posts/space-b.html">최신호 읽기 →</a></div></header>
+<div class="wrap"><article class="post" style="--c:#fde68a"><span class="code-badge">2612_02_기관동향</span><span class="topic-label">기관동향</span><h1 class="post-title">NASA 연말 동향과 KASA 배경 자료</h1><figure style="margin:0 0 var(--space-4)"><img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?auto=format&fit=crop&w=1600&q=80" alt="NASA·KASA 동향 — 로켓 발사 이미지 (Unsplash)" style="width:100%;max-height:420px;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line)"><figcaption class="meta" style="margin-top:var(--space-2)">NASA·KASA 동향 — 로켓 발사 이미지 (Unsplash)</figcaption></figure><h3>보고서 헤더</h3>
 <ul>
 <li>기록 번호: SM-0021 ~ SM-0025</li>
 <li>기간: 2612_02_기관동향</li>
@@ -141,11 +125,6 @@ table{border-collapse:collapse;font-size:var(--text-sm)}td,th{border:1px solid v
 <li>원출처: <a href="https://www.korea.kr/docViewer/iframe_skin/doc.html?fn=2dbb82e03d28bbe55d4e82601c5d3ac4&amp;rs=/docViewer/result/2026.12/03/2dbb82e03d28bbe55d4e82601c5d3ac4">정책브리핑 — 우주항공청</a> (미검증 — 본문 추출 실패)</li>
 <li>짚어가야 할 질문: 5대 분야 합계와 총액의 차이 약 3,029억 원은 어떤 사업으로 구성되며, 전년 대비 45.1% 증액의 집행 역량(인력·시설·민간 수주)은 어떻게 확보되는가? 예산 총액보다 분야별 집행률과 성과 지표의 공개가 정책 평가의 핵심이다.</li>
 </ul>
-<h2>발행 전 체크 메모 (본문 아님)</h2>
-<ul>
-<li>B7·B15는 미검증 표기를 유지한 채 발행하거나, 원발표 확인 후 표기를 해제할 것.</li>
-<li>B3 원자료 날짜(2026-12-14)와 B14·B15 기간 외 표기를 유지할 것.</li>
-<li>표지 이미지는 생성 이미지 캡션을 반드시 함께 게시할 것.</li>
-</ul><p><a class="cta" href="../index.html">홈으로</a></p></article></div>
-<footer><div class="wrap">The Sleeping Observatory · 잠자는 관측소 — <a href="../index.html">소개</a><a href="../space.html">Space 우주</a><a href="../robot.html">Robot 로봇</a><a href="../animals.html">Animals 동물</a> RSS (시제품)</div></footer>
+<p><a class="cta" href="../index.html">홈으로</a></p></article></div>
+<footer class="infobar"><div class="wrap"><span>☾ The Sleeping Observatory · 잠자는 관측소</span><span>✦ 우주 · 로봇 · 동물</span><span>◷ 매주 월요일 주간 과학 브리핑</span><span>* 원출처 링크와 연구 단계를 함께 기록합니다.</span></div></footer>
 </body></html>
